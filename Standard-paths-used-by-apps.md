@@ -23,7 +23,7 @@ Lobby posts form a basic single-threaded chatroom or guestbook.
 
 `/lobby/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/1597335926372.txt`
 
-Display them in sorted order by original timestamp (the timestamp from the path).
+Display them in sorted order by original timestamp (the timestamp from the path).  The timestamp is made using `Date.now()`.
 
 Posts can contain newlines `\n`.  Input forms should allow the insertion of newlines (use `<textarea>`), and posts should be rendered so that newlines are preserved.
 
@@ -68,3 +68,5 @@ To make the "id" of a Todo, do this:
 let sevenDigitString = ('' + Math.floor(Math.random()*9999999)).padStart(7,'0');
 let id = `${Date.now() * 1000}-${sevenDigitString}`;
 ```
+
+Note that this timestamp is Earthstar-style **microseconds**, not javascript-style **milliseconds**, that's why it's multiplied by 1000.  Ideally all timestamps in Earthstar paths should be like this, but it's too late to change some of the existing formats like Lobby.
