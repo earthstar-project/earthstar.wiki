@@ -40,12 +40,31 @@ Use CSS like this to show multiple lines with nice word-breaks:
 
 There's no length limit; if one is very long consider having a "click to read more" button to show the entire thing.
 
+The content is plain text with no markup.  You may auto-link URLs, workspace names, @author names, etc.  If someone enters HTML it should not be rendered as live HTML.
+
+Users can edit their posts.  This doesn't change the timestamp in the path, only the timestamp inside the document.
+
 # Todo
 
 Each todo is made of two documents: one for the label, and one for the checkbox state.
 
-The label is a single line of UTF-8 text.
+The label is a single line of UTF-8 text with no markup.  Don't allow newlines when the user is entering it (use `<input type=text>`).
+
+The checkbox state is the string "true" or "false" without quotes.
 
 `/todo/1606780176966000-8898272/text.txt` --> `get apples`
 
 `/todo/1606780176966000-8898272/isDone.json` --> `true` or `false`
+
+If the checkbox state document is missing, it defaults to `false`.
+
+If the label document is missing, don't render the Todo at all, even if the label document exists.
+
+Todos can be edited by anyone.
+
+To make the "id" of a Todo, do this:
+
+```js
+let sevenDigitString = ('' + Math.floor(Math.random()*9999999)).padStart(7,'0');
+let id = `${Date.now() * 1000}-${sevenDigitString}`;
+```
