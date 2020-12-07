@@ -4,7 +4,7 @@
 
 A human-friendly name to show instead of the shortname (`@cinn`).
 
-`/about/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/name` --> `Cinnamon`
+`/about/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/displayName.txt` --> `Cinnamon`
 
 A single line of UTF-8 text with no formal length limit.  Input forms should not allow newlines (use `<input type=text>`).  Test your app with very long display names to make sure it doesn't break the layout.  This works well:
 
