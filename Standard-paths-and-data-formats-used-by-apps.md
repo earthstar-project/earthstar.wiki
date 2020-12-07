@@ -8,6 +8,12 @@ Documents containing just an empty string should be considered deleted and shoul
 
 Document content is always in UTF-8 and is allowed to contain emojis and other special characters.
 
+When designing new formats:
+* Use `Date.now()*1000` for your timestamps
+* Try to make paths that are already sorted in the order you want to display them in
+* But if you need to filter them more deeply, for example to only show things by one author, the author name needs to come first so you can do a prefix query.
+* Use a separate document for each part of your data that should be independently changeable by different people, for example a Todo text label and the Todo checkbox would each be a separate Earthstar document.
+
 # Apps and their supported data formats
 
 |                                                                           | /about/ | /lobby/ | /todo/ | /twodays-v1.0/ |
