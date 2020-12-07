@@ -89,7 +89,9 @@ Messages should be sorted by the timestamp from their path, not the timestamp th
 
 All messages should be ephemeral messages with `deleteAfter` set to 2 days after the posting time.  Because these are ephemeral messages, they must contain a `!` in the path, and we've put it at the end in this case.
 
-If apps find non-ephemeral messages, they should hide them after 2 days.
+Earthstar will delete ephemeral documents for you when they expire.  Unlike regular deletion when you just write an empty string, ephemeral documents are physically deleted and you won't be able to tell they ever existed.
+
+If apps find non-ephemeral messages, TODO: what to do, ignore them?  ignore them after 2 days?  let them persist permanently?
 
 Each message is a single line of plain text.  It may begin with these IRC-style codes:
 
