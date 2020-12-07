@@ -27,7 +27,7 @@ A single line of UTF-8 text with no formal length limit.  Input forms should not
 
 # Lobby
 
-Lobby posts form a basic single-threaded chatroom or guestbook, with new messages typically appearing at the top.
+Lobby posts form a basic single-threaded chatroom or guestbook, with new messages typically appearing at the top.  There's only one channel for the whole workspace.
 
 `/lobby/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/1597335926372.txt`
 
@@ -81,7 +81,7 @@ Note that this timestamp is Earthstar-style **microseconds**, not javascript-sty
 
 # Twodays Crossing
 
-An IRC-style chatroom.
+An IRC-style chatroom.  There is only one channel for the whole workspace.
 
 `/twodays-v1.0/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/1607201748711.txt!`
 
