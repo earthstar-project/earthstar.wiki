@@ -10,10 +10,10 @@ Document content is always in UTF-8 and is allowed to contain emojis and other s
 
 |                                                                           | /about/ | /lobby/ | /todo/ | /twodays-v1.0/ |
 |---------------------------------------------------------------------------|---------|---------|--------|----------------|
-| [earthstar-lobby](https://github.com/earthstar-project/earthstar-lobby)   | yes     | yes     |        |                |
-| [earthstar-foyer](https://github.com/earthstar-project/earthstar-foyer/)  | yes     | yes     | yes    |                |
 | [twodays-crossing](https://github.com/earthstar-project/twodays-crossing) | yes     |         |        | yes            |
+| [earthstar-foyer](https://github.com/earthstar-project/earthstar-foyer/)  | yes     | yes     | yes    |                |
 | [cozy-lobby](https://github.com/ikethefifth/cozy-lobby)                   | yes     | yes     |        | ?              |
+| [earthstar-lobby](https://github.com/earthstar-project/earthstar-lobby)   | yes     | yes     |        |                |
 
 # About (author profile info)
 
