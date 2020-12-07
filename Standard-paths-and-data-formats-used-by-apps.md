@@ -66,6 +66,27 @@ The content is plain text with no markup.  You may auto-link URLs, workspace nam
 
 Users can edit their posts.  This doesn't change the timestamp in the path, only the timestamp inside the document.
 
+# Twodays Crossing
+
+An IRC-style chatroom.  There is only one channel for the whole workspace.
+
+`/twodays-v1.0/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/1607201748711.txt!`
+
+The timestamp is from `Date.now()`.
+
+Messages should be sorted by the timestamp from their path, not the timestamp they were edited (from `document.timestamp`).
+
+All messages should be ephemeral messages with `deleteAfter` set to 2 days after the posting time.  Because these are ephemeral messages, they must contain a `!` in the path, and we've put it at the end in this case.
+
+Earthstar will delete ephemeral documents for you when they expire.  Unlike regular deletion when you just write an empty string, ephemeral documents are physically deleted and you won't be able to tell they ever existed.
+
+If apps find non-ephemeral messages, TODO: what to do, ignore them?  ignore them after 2 days?  let them persist permanently?
+
+Each message is a single line of plain text.  It may begin with these IRC-style codes:
+
+`/me does something` --> **Cinnamon** does something
+`/describe The sun sets` --> *The sun sets*
+
 # Todo
 
 Each todo is made of two documents: one for the label, and one for the checkbox state.
@@ -93,23 +114,4 @@ let id = `${Date.now() * 1000}-${sevenDigitString}`;
 
 Note that this timestamp is Earthstar-style **microseconds**, not javascript-style **milliseconds**, that's why it's multiplied by 1000.  Ideally all timestamps in Earthstar paths should be like this, but it's too late to change some of the existing formats like Lobby.
 
-# Twodays Crossing
-
-An IRC-style chatroom.  There is only one channel for the whole workspace.
-
-`/twodays-v1.0/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/1607201748711.txt!`
-
-The timestamp is from `Date.now()`.
-
-Messages should be sorted by the timestamp from their path, not the timestamp they were edited (from `document.timestamp`).
-
-All messages should be ephemeral messages with `deleteAfter` set to 2 days after the posting time.  Because these are ephemeral messages, they must contain a `!` in the path, and we've put it at the end in this case.
-
-Earthstar will delete ephemeral documents for you when they expire.  Unlike regular deletion when you just write an empty string, ephemeral documents are physically deleted and you won't be able to tell they ever existed.
-
-If apps find non-ephemeral messages, TODO: what to do, ignore them?  ignore them after 2 days?  let them persist permanently?
-
-Each message is a single line of plain text.  It may begin with these IRC-style codes:
-
-`/me does something` --> **Cinnamon** does something
-`/describe The sun sets` --> *The sun sets*
+The [Earthstar tutorial](https://github.com/earthstar-project/earthstar/blob/master/docs/tutorial.js) is about handling this Todo format and has lots of example code.
