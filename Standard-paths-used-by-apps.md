@@ -6,14 +6,14 @@ Documents containing just an empty string should be considered deleted and shoul
 
 Document content is always in UTF-8 and is allowed to contain emojis and other special characters.
 
-# Apps
+# Apps and their supported data formats
 
-|                  | /about/ | /lobby/ | /todo/ | /twodays-v1.0/ |
-|------------------|---------|---------|--------|----------------|
-| earthstar-lobby  | yes     | yes     |        |                |
-| earthstar-foyer  | yes     | yes     | yes    |                |
-| twodays-crossing | yes     |         |        | yes            |
-| cozy-lobby       | yes     | yes     |        | ?              |
+|                                                                           | /about/ | /lobby/ | /todo/ | /twodays-v1.0/ |
+|---------------------------------------------------------------------------|---------|---------|--------|----------------|
+| [earthstar-lobby](https://github.com/earthstar-project/earthstar-lobby)   | yes     | yes     |        |                |
+| [earthstar-foyer](https://github.com/earthstar-project/earthstar-foyer/)  | yes     | yes     | yes    |                |
+| [twodays-crossing](https://github.com/earthstar-project/twodays-crossing) | yes     |         |        | yes            |
+| [cozy-lobby](https://github.com/ikethefifth/cozy-lobby)                   | yes     | yes     |        | ?              |
 
 # About (author profile info)
 
