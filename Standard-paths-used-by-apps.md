@@ -6,6 +6,9 @@ Documents containing just an empty string should be considered deleted and shoul
 
 Document content is always in UTF-8 and is allowed to contain emojis and other special characters.
 
+# Apps
+
+
 # About (author profile info)
 
 ## Display name
