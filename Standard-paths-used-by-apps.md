@@ -1,3 +1,5 @@
+# General info
+
 Unless otherwise specified, users should be able to edit and delete their documents after posting them.
 
 To "delete" a document, just edit it to contain an empty string.
