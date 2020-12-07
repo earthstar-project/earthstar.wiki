@@ -1,3 +1,9 @@
+Unless otherwise specified, users should be able to edit and delete their documents after posting them.
+
+To "delete" a document, just edit it to contain an empty string.
+
+Documents containing just an empty string should be considered deleted and should be hidden from the UI.
+
 # About (author profile info)
 
 ## Display name
@@ -19,7 +25,7 @@ A single line of UTF-8 text with no formal length limit.  Input forms should not
 
 # Lobby
 
-Lobby posts form a basic single-threaded chatroom or guestbook.
+Lobby posts form a basic single-threaded chatroom or guestbook, with new messages typically appearing at the top.
 
 `/lobby/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/1597335926372.txt`
 
@@ -70,3 +76,22 @@ let id = `${Date.now() * 1000}-${sevenDigitString}`;
 ```
 
 Note that this timestamp is Earthstar-style **microseconds**, not javascript-style **milliseconds**, that's why it's multiplied by 1000.  Ideally all timestamps in Earthstar paths should be like this, but it's too late to change some of the existing formats like Lobby.
+
+# Twodays Crossing
+
+An IRC-style chatroom.
+
+`/twodays-v1.0/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/1607201748711.txt!`
+
+The timestamp is from `Date.now()`.
+
+Messages should be sorted by the timestamp from their path, not the timestamp they were edited (from `document.timestamp`).
+
+All messages should be ephemeral messages with `deleteAfter` set to 2 days after the posting time.  Because these are ephemeral messages, they must contain a `!` in the path, and we've put it at the end in this case.
+
+If apps find non-ephemeral messages, they should hide them after 2 days.
+
+Each message is a single line of plain text.  It may begin with these IRC-style codes:
+
+`/me does something` --> **Cinnamon** does something
+`/describe The sun sets` --> *The sun sets*
