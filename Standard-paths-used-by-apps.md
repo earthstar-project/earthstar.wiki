@@ -16,6 +16,9 @@ Document content is always in UTF-8 and is allowed to contain emojis and other s
 | [earthstar-foyer](https://github.com/earthstar-project/earthstar-foyer/)  | yes     | yes     | yes    |                |
 | [cozy-lobby](https://github.com/ikethefifth/cozy-lobby)                   | yes     | yes     |        | ?              |
 | [earthstar-lobby](https://github.com/earthstar-project/earthstar-lobby)   | yes     | yes     |        |                |
+| [react-earthstar](https://github.com/earthstar-project/react-earthstar)   | yes     |         |        |                |
+
+(react-earthstar provides the UI for switching workspaces etc, and lets you set your display name in `/about/`.  If you want to support any other data formats it's up to your app.)
 
 # About (author profile info)
 
