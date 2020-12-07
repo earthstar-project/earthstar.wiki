@@ -4,6 +4,8 @@ To "delete" a document, just edit it to contain an empty string.
 
 Documents containing just an empty string should be considered deleted and should be hidden from the UI.
 
+Document content is always in UTF-8 and is allowed to contain emojis and other special characters.
+
 # About (author profile info)
 
 ## Display name
