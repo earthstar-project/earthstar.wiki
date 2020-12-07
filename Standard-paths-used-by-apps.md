@@ -8,6 +8,12 @@ Document content is always in UTF-8 and is allowed to contain emojis and other s
 
 # Apps
 
+|                  | /about/ | /lobby/ | /todo/ | /twodays-v1.0/ |
+|------------------|---------|---------|--------|----------------|
+| earthstar-lobby  | yes     | yes     |        |                |
+| earthstar-foyer  | yes     | yes     | yes    |                |
+| twodays-crossing | yes     |         |        | yes            |
+| cozy-lobby       | yes     | yes     |        | ?              |
 
 # About (author profile info)
 
