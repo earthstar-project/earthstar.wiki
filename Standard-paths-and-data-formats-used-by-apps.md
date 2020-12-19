@@ -16,13 +16,15 @@ When designing new formats:
 
 # Apps and their supported data formats
 
-|                                                                           | /about/ | /lobby/ | /todo/ | /twodays-v1.0/ |
-|---------------------------------------------------------------------------|---------|---------|--------|----------------|
-| [twodays-crossing](https://github.com/earthstar-project/twodays-crossing) | yes     |         |        | yes            |
-| [earthstar-foyer](https://github.com/earthstar-project/earthstar-foyer/)  | yes     | yes     | yes    |                |
-| [cozy-lobby](https://github.com/ikethefifth/cozy-lobby)                   | yes     | yes     |        | ?              |
-| [earthstar-lobby](https://github.com/earthstar-project/earthstar-lobby)   | yes     | yes     |        |                |
-| [react-earthstar](https://github.com/earthstar-project/react-earthstar)   | yes     |         |        |                |
+|                                                                           | /about/ | /lobby/ | /todo/ | /twodays-v1.0/ | /wikiblocks-v1/ |
+|---------------------------------------------------------------------------|---------|---------|--------|----------------|-----------------|
+| [twodays-crossing](https://github.com/earthstar-project/twodays-crossing) | yes     |         |        | yes            |                 |
+| [earthstar-foyer](https://github.com/earthstar-project/earthstar-foyer/)  | yes     | yes     | yes    |                |                 |
+| [cozy-lobby](https://github.com/ikethefifth/cozy-lobby)                   | yes     | yes     |        | ?              |                 |
+| [earthstar-lobby](https://github.com/earthstar-project/earthstar-lobby)   | yes     | yes     |        |                |                 |
+| [react-earthstar](https://github.com/earthstar-project/react-earthstar)   | yes     |         |        |                |                 |
+| [wikiblocks](https://github.com/cinnamon-bun/earthstar-wikiblocks)        | yes     |         |        |                | yes             |
+
 
 (react-earthstar provides the UI for switching workspaces etc, and lets you set your display name in `/about/`.  If you want to support any other data formats it's up to your app.)
 
@@ -121,3 +123,35 @@ let id = `${Date.now() * 1000}-${sevenDigitString}`;
 Note that this timestamp is Earthstar-style **microseconds**, not javascript-style **milliseconds**, that's why it's multiplied by 1000.  Ideally all timestamps in Earthstar paths should be like this, but it's too late to change some of the existing formats like Lobby.
 
 The [Earthstar tutorial](https://github.com/earthstar-project/earthstar/blob/master/docs/tutorial.js) is about handling this Todo format and has lots of example code.
+
+# Wikiblocks
+
+(This is likely to change)
+
+A Page is made of Blocks, which are small chunks of Markdown text.
+
+There are also Comments which are attached to either Pages or Blocks (not sure).
+
+A Page exists if it has at least one Block text.md document.
+
+Pages don't have any Earthstar documents themselves; their existence is implied by Blocks.
+
+Blocks can be reordered by changing their sort.json document.  If there's no sort.json, a Block's sort value is the timestamp portion of its block ID (just the integer, without the entropy).
+
+paths:
+```
+    OWNER can be "common" | "~@suzy.bxxx" | "@suzy.bxxx" in the case of comments
+    COMMENT_AUTHOR is "~@zzzz.bxxx"
+    TITLE is a percent-encoded string, use encodeURIComponent
+    BLOCKID and COMMENTID include microsecond timestamps and entropy like "1607997091921015-Gc0r8"
+
+    // blocks
+    /wikiblocks-v1/OWNER/TITLE/block:BLOCKID/text.md    -- markdown text of block
+                                            /sort.json  -- a single float, defaults to current microsecond timestamp, oldest sorts first
+
+    // comment on a block (?)
+    /wikiblocks-v1/OWNER_NO_TILDE/TITLE/block:BLOCKID/comments/comment:COMMENTID/COMMENT_AUTHOR/text.md
+
+    // comment on the page (?)
+    /wikiblocks-v1/OWNER_NO_TILDE/TITLE/comment:COMMENTID/COMMENT_AUTHOR/text.md
+```
