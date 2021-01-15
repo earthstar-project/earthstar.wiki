@@ -53,6 +53,10 @@ It's like the chat status from AIM or other old instant messengers.  What are yo
 
 Expect a single line of plain text.  Emojis ok.  No markdown or anything.  UIs will probably ignore newlines when rendering this.
 
+No formal length limit; UIs will truncate if it's longer than a sentence or two.
+
+UIs can auto-linkify URLs they find in the status text, to make them clickable.
+
 `/about/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/status.txt` --> `going for a walk`
 
 # Lobby
