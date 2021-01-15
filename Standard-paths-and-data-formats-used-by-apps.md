@@ -51,7 +51,7 @@ A single line of UTF-8 text with no formal length limit.  Input forms should not
 
 It's like the chat status from AIM or other old instant messengers.  What are you doing right now?
 
-A single line of plain text.
+Expect a single line of plain text.  Emojis ok.  No markdown or anything.  UIs will probably ignore newlines when rendering this.
 
 `/about/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/status.txt` --> `going for a walk`
 
