@@ -47,6 +47,14 @@ A single line of UTF-8 text with no formal length limit.  Input forms should not
 }
 ```
 
+## Status
+
+It's like the chat status from AIM or other old instant messengers.  What are you doing right now?
+
+A single line of plain text.
+
+`/about/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/status.txt` --> `going for a walk`
+
 # Lobby
 
 Lobby posts form a basic single-threaded chatroom or guestbook, with new messages typically appearing at the top.  There's only one channel for the whole workspace.
