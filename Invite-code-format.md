@@ -10,9 +10,10 @@
 
 ## Details
 
+Example:
 `earthstar:///?workspace=+gardening.abc&pub=http://pub1.org&pub=https://pub2.org&v=1`
 
-reformatted for easier reading, don't actually add newlines to your invite codes:
+Reformatted for easier reading -- don't actually add newlines to your invite codes!
 ```
 earthstar:///
     ? workspace=+gardening.abc
@@ -21,8 +22,8 @@ earthstar:///
     & v=1
 ```
 
-
 * Three slashes up front, because the traditional URL format is `scheme://location/path?query`.  We're not using the `location` or `path` in the invitation, so the slashes pile up.
+* Keys can occur more than once e.g. for multiple pubs
 
 ### How to parse
 
