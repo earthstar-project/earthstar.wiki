@@ -88,7 +88,7 @@ Users can edit their posts.  This doesn't change the timestamp in the path, only
 
 # Twodays Crossing
 
-An IRC-style chatroom.  There is only one channel for the whole workspace.
+An IRC-style chatroom.  There is only one chat channel for the whole workspace.
 
 ## Character Name
 
