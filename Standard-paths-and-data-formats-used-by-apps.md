@@ -115,7 +115,7 @@ Each message is a single line of plain text.  It may begin with these IRC-style 
 `/me does something` --> **Cinnamon** does something
 `/describe The sun sets` --> *The sun sets*
 
-# Todo
+# Todo Lists
 
 Each todo is made of two documents: one for the label, and one for the checkbox state.
 
