@@ -90,7 +90,7 @@ Users can edit their posts.  This doesn't change the timestamp in the path, only
 
 An IRC-style chatroom.  There is only one channel for the whole workspace.
 
-## Display name
+## Character Name
 
 `/twodays-v1.0/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/characterName.txt`
 
