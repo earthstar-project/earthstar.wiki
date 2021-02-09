@@ -61,7 +61,7 @@ UIs can auto-linkify URLs they find in the status text, to make them clickable.
 
 # Lobby
 
-Lobby posts form a basic single-threaded chatroom or guestbook, with new messages typically appearing at the top.  There's only one channel for the whole workspace.
+Lobby posts form a basic single-threaded chatroom or guestbook, with new messages typically appearing at the top.  There's only one chat channel for the whole workspace.
 
 `/lobby/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/1597335926372.txt`
 
