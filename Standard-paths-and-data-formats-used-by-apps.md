@@ -90,6 +90,14 @@ Users can edit their posts.  This doesn't change the timestamp in the path, only
 
 An IRC-style chatroom.  There is only one channel for the whole workspace.
 
+## Display name
+
+`/twodays-v1.0/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/characterName.txt`
+
+Because Twodays Crossing is a sort of roleplaying space, it lets you use a different Display Name than in other apps.  Besides the path difference, this follows all the same rules and assumptions as regular Display Names (e.g. `/about/~AUTHOR/displayName.txt`
+
+## Messages
+
 `/twodays-v1.0/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/1607201748711.txt!`
 
 The timestamp is from `Date.now()`.
