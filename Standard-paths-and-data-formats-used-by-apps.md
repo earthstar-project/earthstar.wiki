@@ -175,3 +175,42 @@ paths:
     // comment on the page (?)
     /wikiblocks-v1/OWNER_NO_TILDE/TITLE/comment:COMMENTID/COMMENT_AUTHOR/text.md
 ```
+
+# Buntimer
+
+[Buntimer](https://github.com/cinnamon-bun/buntimer-earthstar) is visual countdown timer for daily uses like cooking, chores, and appointments.
+
+### Paths
+
+Each timer is stored as a single document holding JSON.  They are ephemeral documents which expire in 7 days, since we expect to only care about today's events anyway and we don't want to accumulate clutter.
+
+Timer ids are randomly generated strings.
+
+https://github.com/cinnamon-bun/buntimer-earthstar/blob/bf15671a670c950894335633f42bfcd10ec5d11d/src/buntimer.tsx#L60
+```
+`/buntimer-v1/timers/common/${timer.id}!.json`
+```
+
+All timers are "common" (editable by anyone in the workspace).
+
+### Data format
+
+https://github.com/cinnamon-bun/buntimer-earthstar/blob/bf15671a670c950894335633f42bfcd10ec5d11d/src/buntimer.tsx#L39-L44
+```ts
+interface Timer {
+    id: string;  // a random unique string
+    endTime: number;  // in javascript-style ms, not earthstar-style microseconds
+    name: string;
+    isDone: boolean;
+}
+```
+
+Example
+```json
+{
+  "id":"564143514787",
+  "name":"lunchtime",
+  "endTime":1614362416976,
+  "isDone":false
+}
+```
