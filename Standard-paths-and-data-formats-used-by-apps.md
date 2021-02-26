@@ -4,19 +4,22 @@ Here we've documented the data formats used by known apps.
 
 # General guidelines for data formats
 
+Document paths should end in a file extension such as `.json` or `.txt` to guide apps in how to read them.
+
 Unless otherwise specified, users should be able to edit and delete their documents after posting them.
 
-To "delete" a document, just edit it to contain an empty string.
-
-Documents containing just an empty string should be considered deleted and should be hidden from the UI.
+To "delete" a document, just edit it to contain an empty string.  Documents containing just an empty string should be considered deleted and should be hidden from the UI.
 
 Document content is always in UTF-8 and is allowed to contain emojis and other special characters.
 
 When designing new formats:
-* Use `Date.now()*1000` for your timestamps
-* Try to make paths that are already sorted in the order you want to display them in
-* But if you need to filter them more deeply, for example to only show things by one author, the author name needs to come first so you can do a prefix query.
-* Use a separate document for each part of your data that should be independently changeable by different people, for example a Todo text label and the Todo checkbox would each be a separate Earthstar document.
+* Use a separate document for each part of your data that should be independently changeable by different people at the same time.  For example a Todo text label and the Todo checkbox would each be a separate Earthstar document.
+* Specify if you will use milliseconds (Javascript style) or microseconds (Earthstar style) for your timestamp.  (Microseconds are `Date.now()*1000`.)  It will be a common compatibility problem between apps to use different timestamp styles.
+* Try to make paths that are alphabetically sorted in the order you want to display them in, to save a sorting step on display.  When you query data in Earthstar it comes back already sorted by path.
+* If you need to filter your documents more deeply, for example to only show things by one author, the author name needs to come first so you can do a `pathStartsWith` query for efficiency.
+* Remember to include the `~` in front of usernames if you want to limit write permissions.
+
+For deeper reading, see the [Tutorial](https://github.com/earthstar-project/earthstar/blob/main/docs/tutorial.md#review-earthstar-in-30-seconds) and the [Rules of Earthstar](https://github.com/earthstar-project/earthstar/blob/main/docs/rules-of-earthstar.md)
 
 # Apps and their supported data formats
 
