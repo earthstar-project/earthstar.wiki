@@ -1,4 +1,8 @@
-# General info
+Since many apps can read and write documents into the same Earthstar workspace, like it was a shared folder, we need some agreement on common data formats if we want our apps to interoperate.
+
+Here we've documented the data formats used by known apps.
+
+# General guidelines for data formats
 
 Unless otherwise specified, users should be able to edit and delete their documents after posting them.
 
