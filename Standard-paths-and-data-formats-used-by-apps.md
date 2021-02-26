@@ -130,11 +130,13 @@ Each message is a single line of plain text.  It may begin with these IRC-style 
 
 # Todo Lists
 
-Each todo is made of two documents: one for the label, and one for the checkbox state.
+This format only allows for a single todo list in the entire workspace.  TODO: fix this!
+
+Each todo item is made of two documents: one for the text label, and one for the checkbox state.
 
 The label is a single line of UTF-8 text with no markup.  Don't allow newlines when the user is entering it (use `<input type=text>`).
 
-The checkbox state is the string "true" or "false" without quotes.
+The checkbox state is the string "true" or "false" without quotes, which happens to be valid JSON.
 
 `/todo/1606780176966000-8898272/text.txt` --> `get apples`
 
