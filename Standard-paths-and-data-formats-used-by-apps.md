@@ -24,9 +24,9 @@ When designing new formats:
 | [earthstar-lobby](https://github.com/earthstar-project/earthstar-lobby)   | yes     | yes     |        |                |                 |               |
 | [react-earthstar](https://github.com/earthstar-project/react-earthstar)   | yes     |         |        |                |                 |               |
 | [wikiblocks](https://github.com/cinnamon-bun/earthstar-wikiblocks)        | yes     |         |        |                | yes             |               |
-| [buntimer](https://github.com/cinnamon-bun/buntimer-earthstar)            | yes     |         |        |                |                 | yes           |
+| [buntimer](https://github.com/cinnamon-bun/buntimer-earthstar)            |         |         |        |                |                 | yes           |
 
-(react-earthstar provides the UI for switching workspaces etc, and lets you set your display name in `/about/`.  If you want to support any other data formats it's up to your app.)
+Note also that most apps are built with react-earthstar which provides a UI for setting display names in `/about/`.
 
 # About (author profile info)
 
