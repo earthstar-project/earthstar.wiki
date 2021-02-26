@@ -16,15 +16,15 @@ When designing new formats:
 
 # Apps and their supported data formats
 
-|                                                                           | /about/ | /lobby/ | /todo/ | /twodays-v1.0/ | /wikiblocks-v1/ |
-|---------------------------------------------------------------------------|---------|---------|--------|----------------|-----------------|
-| [twodays-crossing](https://github.com/earthstar-project/twodays-crossing) | yes     |         |        | yes            |                 |
-| [earthstar-foyer](https://github.com/earthstar-project/earthstar-foyer/)  | yes     | yes     | yes    |                |                 |
-| [cozy-lobby](https://github.com/ikethefifth/cozy-lobby)                   | yes     | yes     |        | ?              |                 |
-| [earthstar-lobby](https://github.com/earthstar-project/earthstar-lobby)   | yes     | yes     |        |                |                 |
-| [react-earthstar](https://github.com/earthstar-project/react-earthstar)   | yes     |         |        |                |                 |
-| [wikiblocks](https://github.com/cinnamon-bun/earthstar-wikiblocks)        | yes     |         |        |                | yes             |
-
+|                                                                           | /about/ | /lobby/ | /todo/ | /twodays-v1.0/ | /wikiblocks-v1/ | /buntimer-v1/ |
+|---------------------------------------------------------------------------|---------|---------|--------|----------------|-----------------|---------------|
+| [twodays-crossing](https://github.com/earthstar-project/twodays-crossing) | yes     |         |        | yes            |                 |               |
+| [earthstar-foyer](https://github.com/earthstar-project/earthstar-foyer/)  | yes     | yes     | yes    |                |                 |               |
+| [cozy-lobby](https://github.com/ikethefifth/cozy-lobby)                   | yes     | yes     |        | ?              |                 |               |
+| [earthstar-lobby](https://github.com/earthstar-project/earthstar-lobby)   | yes     | yes     |        |                |                 |               |
+| [react-earthstar](https://github.com/earthstar-project/react-earthstar)   | yes     |         |        |                |                 |               |
+| [wikiblocks](https://github.com/cinnamon-bun/earthstar-wikiblocks)        | yes     |         |        |                | yes             |               |
+| [buntimer](https://github.com/cinnamon-bun/buntimer-earthstar)            | yes     |         |        |                |                 | yes           |
 
 (react-earthstar provides the UI for switching workspaces etc, and lets you set your display name in `/about/`.  If you want to support any other data formats it's up to your app.)
 
