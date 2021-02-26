@@ -16,6 +16,8 @@ When designing new formats:
 
 # Apps and their supported data formats
 
+So far only data in `/about/` is considered standardized; the rest are app-specific.
+
 |                                                                            | /about/                       | /lobby/ | /todo/ | /twodays-v1.0/ | /wikiblocks-v1/ | /buntimer-v1/ |
 |----------------------------------------------------------------------------|-------------------------------|---------|--------|----------------|-----------------|---------------|
 | [twodays-crossing](https://github.com/earthstar-project/twodays-crossing)  | yes                           |         |        | yes            |                 |               |
