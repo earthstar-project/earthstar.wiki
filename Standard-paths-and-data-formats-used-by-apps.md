@@ -229,3 +229,7 @@ Example
   "isDone":false
 }
 ```
+
+UIs should support these actions on a timer:
+* **Delete** -- remove it completely, by overwriting the Earthstar document with an empty string
+* **Complete** -- mark it as done.  Completed timers may be hidden by default but users may want to look back and see a history of them.
