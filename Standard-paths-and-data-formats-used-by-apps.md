@@ -100,7 +100,7 @@ Users can edit their posts.  This doesn't change the timestamp in the path becau
 
 # Twodays Crossing
 
-An IRC-style chatroom.  There is only one chat channel for the whole workspace.
+An IRC-style chatroom.  There is only one chat channel for the whole workspace.  This is a variation on the Lobby format.
 
 ## Character Name
 
@@ -112,13 +112,13 @@ Because Twodays Crossing is a sort of roleplaying space, it lets you use a diffe
 
 `/twodays-v1.0/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/1607201748711.txt!`
 
-The timestamp is from `Date.now()`.
+The timestamp is Javascript-style milliseconds (`Date.now()`).
 
 Messages should be sorted by the timestamp from their path, not the timestamp they were edited (from `document.timestamp`).
 
 All messages should be ephemeral messages with `deleteAfter` set to 2 days after the posting time.  Because these are ephemeral messages, they must contain a `!` in the path, and we've put it at the end in this case.
 
-Earthstar will delete ephemeral documents for you when they expire.  Unlike regular deletion when you just write an empty string, ephemeral documents are physically deleted and you won't be able to tell they ever existed.
+Earthstar will delete ephemeral documents for you when they expire -- you don't have to do anything.  Unlike regular deletion when you just write an empty string, ephemeral documents are physically deleted and you won't be able to tell they ever existed.
 
 If apps find non-ephemeral messages, TODO: what to do, ignore them?  ignore them after 2 days?  let them persist permanently?
 
@@ -126,6 +126,7 @@ Each message is a single line of plain text.  It may begin with these IRC-style 
 
 `/me does something` --> **Cinnamon** does something
 `/describe The sun sets` --> *The sun sets*
+`/nick My New Name` --> *Changes your nickname to My New Name (see Character Name above)*
 
 # Todo Lists
 
