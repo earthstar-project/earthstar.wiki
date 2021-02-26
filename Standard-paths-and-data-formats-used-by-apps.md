@@ -48,6 +48,8 @@ A single line of UTF-8 text with no formal length limit.  Input forms should not
 }
 ```
 
+Most apps read this data format to show meaningful usernames.  React-earthstar provides UI for setting your display name.
+
 ## Status
 
 It's like the chat status from AIM or other old instant messengers.  What are you doing right now?
@@ -59,6 +61,8 @@ No formal length limit; UIs will truncate if it's longer than a sentence or two.
 UIs can auto-linkify URLs they find in the status text, to make them clickable.
 
 `/about/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/status.txt` --> `going for a walk`
+
+Currently only [earthstar-status](https://github.com/earthstar-project/earthstar-status/) shows this data format.
 
 # Lobby
 
