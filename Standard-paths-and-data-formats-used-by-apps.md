@@ -79,11 +79,9 @@ Lobby posts form a basic single-threaded chatroom or guestbook, with new message
 
 `/lobby/~@cinn.bmxtgzizm62a5emwygayfomzs4z3wwe2y6wvhybkz6dgjm7smxfqa/1597335926372.txt`
 
-Display them in sorted order by original timestamp (the timestamp from the path).  The timestamp is made using `Date.now()`.
+Display them in sorted order by creation timestamp (from the path).  The path's timestamp is made using Javascript milliseconds (`Date.now()`), not Earthstar style microseconds.
 
-Posts can contain newlines `\n`.  Input forms should allow the insertion of newlines (use `<textarea>`), and posts should be rendered so that newlines are preserved.
-
-Use CSS like this to show multiple lines with nice word-breaks:
+Posts can contain newlines `\n`.  Input forms should allow the insertion of newlines (use `<textarea>`).  Make sure to show newlines when rendering posts.  You can use CSS like this to show multiple lines with nice word-breaks:
 
 ```css
 .multiLineLobbyPost {
@@ -98,7 +96,7 @@ There's no length limit; if one is very long consider having a "click to read mo
 
 The content is plain text with no markup.  You may auto-link URLs, workspace names, @author names, etc.  If someone enters HTML it should not be rendered as live HTML.
 
-Users can edit their posts.  This doesn't change the timestamp in the path, only the timestamp inside the document.
+Users can edit their posts.  This doesn't change the timestamp in the path because the path can't change, but the Earthstar document's `timestamp` field will change when edited.  The user interface can optionally show "edited at 12:30".  (For display, sort documents by creation time e.g. the time in the path.)
 
 # Twodays Crossing
 
