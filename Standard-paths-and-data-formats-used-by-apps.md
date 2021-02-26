@@ -124,9 +124,9 @@ If apps find non-ephemeral messages, TODO: what to do, ignore them?  ignore them
 
 Each message is a single line of plain text.  It may begin with these IRC-style codes:
 
-`/me does something` --> **Cinnamon** does something
-`/describe The sun sets` --> *The sun sets*
-`/nick My New Name` --> *Changes your nickname to My New Name (see Character Name above)*
+* `/me does something` --> **Cinnamon** does something
+* `/describe The sun sets` --> *The sun sets*
+* `/nick My New Name` --> *Changes your nickname to My New Name (see Character Name above)*
 
 # Todo Lists
 
