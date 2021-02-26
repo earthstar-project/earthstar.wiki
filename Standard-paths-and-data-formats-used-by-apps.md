@@ -19,7 +19,7 @@ When designing new formats:
 * If you need to filter your documents more deeply, for example to only show things by one author, the author name needs to come first so you can do a `pathStartsWith` query for efficiency.
 * Remember to include the `~` in front of usernames if you want to limit write permissions.
 
-For deeper reading, see the [Tutorial](https://github.com/earthstar-project/earthstar/blob/main/docs/tutorial.md#review-earthstar-in-30-seconds) and the [Rules of Earthstar](https://github.com/earthstar-project/earthstar/blob/main/docs/rules-of-earthstar.md)
+For deeper reading, see the [Tutorial](https://github.com/earthstar-project/earthstar/blob/main/docs/tutorial.md#review-earthstar-in-30-seconds) and the [Rules of Earthstar](https://github.com/earthstar-project/earthstar/blob/main/docs/rules-of-earthstar.md).
 
 # Apps and their supported data formats
 
